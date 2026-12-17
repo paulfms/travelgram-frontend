@@ -1,29 +1,34 @@
-<h1 align="center"> Travelgram ✈️ </h1>
+# Travelgram
 
-![image](https://github.com/paulfms/projeto-travelgram-frontend/assets/15272145/19ff32f6-9993-4016-ba45-93a2c2ef3dea)
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/travelgram-frontend/)
 
+## About
 
-<p align="center"> Criado no dia 30/05/2024 </p>
+A traveler profile brings a short biography, trip statistics, and a photo album into a single page. The gallery and profile use local sample content.
 
-## ☀️ Sobre
-O Projeto Travelgram do <b>MBA Fullstack Rocketseat</b>, tem como objetivo aplicar os conhecimentos Avançado de HTML e CSS aprendidos em aulas de forma prática.
+## Screenshots across devices
 
-Nesse projeto foi utilizado de forma avançada:
-- HTML
-- CSS
-- Grid
-- Gap
-- Normal flow
-- Position
-- Variáveis
+![Travelgram · Desktop](./docs/screenshots/desktop.jpg)
 
-## 🔗 Projeto em produção
+| Tablet | Mobile |
+| --- | --- |
+| ![Travelgram · Tablet](./docs/screenshots/tablet.jpg) | ![Travelgram · Mobile](./docs/screenshots/mobile.jpg) |
 
-- Clique no Link para acessar: https://paulfms.github.io/projeto-travelgram-frontend/
+## Technologies and structure
 
+| Location | Responsibility |
+| --- | --- |
+| [`index.html`](./index.html) | Separates the navigation, profile summary, and photo collection. |
+| [`styles`](./styles) | Component styles align profile details and lay out the photo grid. |
 
-## 🎉 Reconhecimento
+[Original project notes and acknowledgments](https://github.com/paulfms/travelgram-frontend/blob/a55e1f0baa1ba4cf44bb24a51b9d681b9096fb96/README.md)
 
-Rocketseat e Sirius,
+## How to test locally
 
-Agradeço todo o cuidado que a <b> Rocketseat </b> tem em oferecer o melhor em aprendizado em desenvolvimento web e também muito obrigado ao instrutor e orientador <b> Mayk Brito </b> por esse primeiro módulo com conteúdos ricos em conceitos e didática fantástica.
+From the repository root, serve the files with Python 3 and open <http://localhost:8000>.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Compare the arrangement of the profile summary and photos on desktop and at a 390 px viewport.
