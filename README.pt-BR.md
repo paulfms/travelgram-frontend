@@ -1,6 +1,6 @@
 # Travelgram
 
-[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/projeto-travelgram-frontend/)
+[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/travelgram-frontend/)
 
 ## Sobre
 
@@ -21,7 +21,7 @@ Perfil de viajante que reúne biografia, estatísticas das viagens e álbum de f
 | [`index.html`](./index.html) | Separa navegação, resumo do perfil e coleção de fotos. |
 | [`styles`](./styles) | Os estilos dos componentes alinham os dados do perfil e organizam a grade de fotos. |
 
-[Notas e agradecimentos originais do projeto](https://github.com/paulfms/projeto-travelgram-frontend/blob/a55e1f0baa1ba4cf44bb24a51b9d681b9096fb96/README.md)
+[Notas e agradecimentos originais do projeto](https://github.com/paulfms/travelgram-frontend/blob/a55e1f0baa1ba4cf44bb24a51b9d681b9096fb96/README.md)
 
 ## Como testar localmente
 

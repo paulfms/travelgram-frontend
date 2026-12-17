@@ -1,6 +1,6 @@
 # Travelgram
 
-**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-travelgram-frontend/)
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/travelgram-frontend/)
 
 ## About
 
@@ -21,7 +21,7 @@ A traveler profile brings a short biography, trip statistics, and a photo album 
 | [`index.html`](./index.html) | Separates the navigation, profile summary, and photo collection. |
 | [`styles`](./styles) | Component styles align profile details and lay out the photo grid. |
 
-[Original project notes and acknowledgments](https://github.com/paulfms/projeto-travelgram-frontend/blob/a55e1f0baa1ba4cf44bb24a51b9d681b9096fb96/README.md)
+[Original project notes and acknowledgments](https://github.com/paulfms/travelgram-frontend/blob/a55e1f0baa1ba4cf44bb24a51b9d681b9096fb96/README.md)
 
 ## How to test locally
 
